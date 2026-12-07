@@ -796,7 +796,7 @@
             <li data-en="&lt;b&gt;Access&lt;/b&gt;Telnet, WebSockets and Cloudflare Tunnel with HMAC-SHA256: from the internet, with no public IP."><b>Acceso</b>Telnet, WebSockets y Cloudflare Tunnel con HMAC-SHA256: desde internet, sin IP pública.</li>
             <li data-en="&lt;b&gt;Blasco AI&lt;/b&gt;A Gemini-powered assistant that receives live telemetry with every message."><b>Blasco AI</b>Asistente con Gemini que recibe la telemetría en vivo en cada mensaje.</li>
             <li data-en="&lt;b&gt;Hardware&lt;/b&gt;NFC, DHT11 and HC-SR04 with auto-recovery and pins you can remap from the captive portal."><b>Hardware</b>NFC, DHT11 y HC-SR04 con autorrecuperación y pines reasignables desde el portal cautivo.</li>
-            <li data-en="&lt;b&gt;Running&lt;/b&gt;2,000+ hours of uptime without issues and 2,000+ rows in its database."><b>En marcha</b>+2.000 horas de uptime sin problemas y +2.000 filas en su base de datos.</li>
+            <li data-en="&lt;b&gt;Running&lt;/b&gt;5,000+ hours of uptime without issues and 2,000+ rows in its database."><b>En marcha</b>+5.000 horas de uptime sin problemas y +2.000 filas en su base de datos.</li>
           </ul>
           <div class="ctas">
             <a class="btn solid" href="https://blascoos.qzz.io/" data-en="Visit the site ↗" target="_blank" rel="noopener">Ver la web ↗</a>
@@ -804,14 +804,14 @@
           </div>
         </div>
         <div class="visual">
-          <div class="term tele" role="img" aria-label="Telemetría de ejemplo de Blasco OS: carga de los dos núcleos, sensores y más de 2.000 horas de uptime" data-en-label="Sample Blasco OS telemetry: load of both cores, sensors and 2,000+ hours of uptime">
+          <div class="term tele" role="img" aria-label="Telemetría de ejemplo de Blasco OS: carga de los dos núcleos, sensores y más de 5.000 horas de uptime" data-en-label="Sample Blasco OS telemetry: load of both cores, sensors and 5,000+ hours of uptime">
             <div class="tele-head"><span data-en="Blasco OS · Telemetry">Blasco OS · Telemetría</span><span class="tele-live"><i aria-hidden="true"></i>v0.3.0</span></div>
             <div class="l tele-row m"><b>Core 0</b><span class="d" data-en="network · OTA">red · OTA</span><span class="meter"><i id="t-c0"></i></span><span class="v" id="t-c0v">64 %</span></div>
             <div class="l tele-row m"><b>Core 1</b><span class="d">hardware</span><span class="meter"><i id="t-c1"></i></span><span class="v" id="t-c1v">41 %</span></div>
             <div class="l tele-row"><b>DHT11</b><span class="d" id="t-env">23,4 °C · 48 %</span></div>
             <div class="l tele-row"><b>HC-SR04</b><span class="d" id="t-dist">112 cm</span></div>
             <div class="l tele-row"><b>NFC</b><span class="d"><span data-en="last card">última tarjeta</span> · 04:A2:9F:1C</span></div>
-            <div class="l tele-row up"><b>Uptime</b><span class="d" id="t-up">2.000 h 14 min 07 s</span></div>
+            <div class="l tele-row up"><b>Uptime</b><span class="d" id="t-up">5.000 h 14 min 07 s</span></div>
           </div>
           <figure class="shot">
             <img src="/assets/cinematic/blascoos-login.jpg" data-en-alt="ESP32 Blasco OS control panel sign-in" alt="Acceso al panel de control de ESP32 Blasco OS" width="1440" height="900" loading="lazy" decoding="async">
@@ -1379,7 +1379,7 @@
     document.addEventListener('focusout', e => { if (!focusSec || !focusSec.contains(e.relatedTarget)) focusSec = null; });
 
     /* ---------- Telemetría de ejemplo de Blasco OS: solo se mueve mientras se ve ---------- */
-    const T = { c0: 64, c1: 41, t: 23.4, h: 48, d: 112, up: 2000 * 3600 + 14 * 60 + 7 };
+    const T = { c0: 64, c1: 41, t: 23.4, h: 48, d: 112, up: 5000 * 3600 + 14 * 60 + 7 };
     // 'always': en español, toLocaleString escribiría «2000» sin el punto de los miles
     const num = (v, dec = 0) => v.toLocaleString(lang === 'en' ? 'en-US' : 'es-ES', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: 'always' });
     const pad = v => String(v).padStart(2, '0');
